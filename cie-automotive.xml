@@ -5,8 +5,17 @@
     <link>https://cieautomotive.com/noticias</link>
     <description>Últimas noticias corporativas y financieras de CIE Automotive</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:49:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:30:02 +0000</lastBuildDate>
     <ns0:link href="https://cieautomotive.com/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CIE Automotive adquiere la brasileña Paranoá</title>
+      <link>https://cieautomotive.com/w/cie-automotive-adquiere-la-brasile%C3%B1a-parano%C3%A1</link>
+      <description>Incorpora así en su portfolio la tecnología de fabricación de componentes de caucho, hasta ahora no presente en el Grupo.
+Anuncia también su participación en una start-up tecnológica y de IA enfocada en el sector de automoción.</description>
+      <category>CIE Automotive</category>
+      <guid isPermaLink="true">https://cieautomotive.com/w/cie-automotive-adquiere-la-brasile%C3%B1a-parano%C3%A1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>CIE Automotive acelera su crecimiento y alcanza los 275 millones de euros de beneficio en los nueve primeros meses</title>
       <link>https://cieautomotive.com/w/cie-automotive-acelera-su-crecimiento-y-alcanza-los-275-millones-de-euros-de-beneficio-en-los-nueve-primeros-meses</link>
@@ -161,14 +170,6 @@ CIE Automotive es una de las primeras empresas españolas que recibe apoyo de co
       <category>CIE Automotive</category>
       <guid isPermaLink="true">https://cieautomotive.com/w/cie-automotive-desaf%C3%ADa-al-sector-con-un-beneficio-r%C3%A9cord-de-326-millones-de-euros-en-2024</guid>
       <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Los objetivos a corto plazo y ”net-zero” de CIE Automotive, validados por SBTi</title>
-      <link>https://cieautomotive.com/w/los-objetivos-a-corto-plazo-y-net-zero-de-cie-automotive-validados-por-sbti</link>
-      <description>La validación de los objetivos por parte de SBTi es un paso adelante clave en el contexto del compromiso general de la compañía con la emergencia climática</description>
-      <category>CIE Automotive</category>
-      <guid isPermaLink="true">https://cieautomotive.com/w/los-objetivos-a-corto-plazo-y-net-zero-de-cie-automotive-validados-por-sbti</guid>
-      <pubDate>Wed, 11 Dec 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
