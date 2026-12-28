@@ -5,8 +5,16 @@
     <link>https://cieautomotive.com/noticias</link>
     <description>Últimas noticias corporativas y financieras de CIE Automotive</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:56:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:40:50 +0000</lastBuildDate>
     <ns0:link href="https://cieautomotive.com/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CIE Automotive adquiere el 100% del Grupo Zanini</title>
+      <link>https://cieautomotive.com/w/cie-automotive-adquiere-el-100-del-grupo-zanini</link>
+      <description>La compañía es un proveedor líder mundial en estilismos y acabados de llantas, carrocería e interiores de automoción</description>
+      <category>CIE Automotive</category>
+      <guid isPermaLink="true">https://cieautomotive.com/w/cie-automotive-adquiere-el-100-del-grupo-zanini</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>CIE Automotive adquiere la brasileña Paranoá</title>
       <link>https://cieautomotive.com/w/cie-automotive-adquiere-la-brasile%C3%B1a-parano%C3%A1</link>
@@ -162,14 +170,6 @@ CIE Automotive es una de las primeras empresas españolas que recibe apoyo de co
       <category>CIE Automotive</category>
       <guid isPermaLink="true">https://cieautomotive.com/w/np-informe-de-contribuci%C3%B3n-fiscal-2024</guid>
       <pubDate>Mon, 03 Mar 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CIE Automotive desafía al sector con un beneficio récord de 326 millones de euros en 2024</title>
-      <link>https://cieautomotive.com/w/cie-automotive-desaf%C3%ADa-al-sector-con-un-beneficio-r%C3%A9cord-de-326-millones-de-euros-en-2024</link>
-      <description>Incrementa ventas y resultados con un alto nivel de generación de caja que lleva el endeudamiento hasta mínimos históricos</description>
-      <category>CIE Automotive</category>
-      <guid isPermaLink="true">https://cieautomotive.com/w/cie-automotive-desaf%C3%ADa-al-sector-con-un-beneficio-r%C3%A9cord-de-326-millones-de-euros-en-2024</guid>
-      <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
